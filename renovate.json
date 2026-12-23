@@ -1,0 +1,9 @@
+{
+  "enabledManagers": ["bazel-module"],
+  "packageRules": [
+    {
+      "matchPackageNames": ["rules_cc"],
+      "allowedVersions": "0.2.26"
+    }
+  ]
+}
